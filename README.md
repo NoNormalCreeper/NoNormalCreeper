@@ -93,7 +93,7 @@ UTC+8 · English / Chinese(Simplified/Traditional)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-300%20hrs%2014%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-17.52%20million%20lines%20of%20code-blue?style=flat)
 
@@ -136,41 +136,42 @@ Sunday                   782 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 14 mins        ████████████████░░░░░░░░░   64.92 % 
-Python                   29 mins             ██████░░░░░░░░░░░░░░░░░░░   25.71 % 
-Markdown                 10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+Other                    1 hr 52 mins        ██████████████████░░░░░░░   73.73 % 
+Python                   29 mins             █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
+Markdown                 10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 🔥 Editors: 
-VS Code                  1 hr 54 mins        █████████████████████████   100.00 % 
+VS Code                  2 hrs 32 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-python-programming-lab   1 hr 13 mins        ████████████████░░░░░░░░░   63.98 % 
-network-storage-lab      41 mins             █████████░░░░░░░░░░░░░░░░   36.02 % 
+python-programming-lab   1 hr 32 mins        ███████████████░░░░░░░░░░   60.44 % 
+network-storage-lab      59 mins             ██████████░░░░░░░░░░░░░░░   38.59 % 
+algorithm-design-lab-3   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
 
 💻 Operating System: 
-WSL                      1 hr 54 mins        █████████████████████████   100.00 % 
+WSL                      2 hrs 32 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 46 mins (92.8%)
+⏱ AI Coding Time: 2 hrs 24 mins (94.61%)
 
 ✍️ 0 lines written by AI, 3 lines written by hand (0.0% AI-written)
 
-🔤 31,919,756 Input Tokens, 185,075 Output Tokens
+🔤 33,839,128 Input Tokens, 223,058 Output Tokens
 
-💵 $262.76 Estimated AI Cost This Week
+💵 $279.64 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 49 AI Prompts
+🧠 10 AI Sessions, 60 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 11,414 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 9,329 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -187,6 +188,6 @@ Verilog                  1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 01:04:44 UTC
+ Last Updated on 22/12/2026 03:12:01 UTC
 <!--END_SECTION:waka-->
 
