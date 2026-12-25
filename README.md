@@ -87,6 +87,8 @@ UTC+8 · English / Chinese(Simplified/Traditional)
 
 ![Github stats](https://github-profile-trophy.vercel.app/?username=NoNormalCreeper)
 
+[![Tokscale Stats](https://tokscale.ai/api/embed/NoNormalCreeper/svg?template=terminal&graph=1&tokens=full&cost=compact)](https://tokscale.ai/u/NoNormalCreeper)
+
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C281%20hrs%208%20mins-blue?style=flat)
