@@ -97,7 +97,7 @@ UTC+8 · English / Chinese(Simplified/Traditional)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.85%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.18%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -111,24 +111,24 @@ UTC+8 · English / Chinese(Simplified/Traditional)
  > 
 > 🔑 28 Private Repositories 
  > 
-**I'm an Early 🐤** 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                741 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-🌆 Daytime                4262 commits        ███████████░░░░░░░░░░░░░░   42.74 % 
-🌃 Evening                3376 commits        ████████░░░░░░░░░░░░░░░░░   33.85 % 
-🌙 Night                  1593 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+🌞 Morning                632 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+🌆 Daytime                4175 commits        ███████████░░░░░░░░░░░░░░   42.92 % 
+🌃 Evening                3329 commits        █████████░░░░░░░░░░░░░░░░   34.22 % 
+🌙 Night                  1592 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1900 commits        █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Tuesday                  882 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-Wednesday                923 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-Thursday                 2808 commits        ███████░░░░░░░░░░░░░░░░░░   28.16 % 
-Friday                   1328 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
-Saturday                 1355 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-Sunday                   776 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+Monday                   1867 commits        █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Tuesday                  866 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Wednesday                876 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+Thursday                 2796 commits        ███████░░░░░░░░░░░░░░░░░░   28.74 % 
+Friday                   1288 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
+Saturday                 1279 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
+Sunday                   756 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
 ```
 
 
@@ -188,6 +188,6 @@ Verilog                  1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 04:15:22 UTC
+ Last Updated on 30/12/2026 02:39:17 UTC
 <!--END_SECTION:waka-->
 
